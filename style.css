@@ -1,0 +1,30 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:20px;font-family:Nunito,sans-serif;color:#fff6ec;text-align:center;
+  background:linear-gradient(135deg,#1b1046,#4a1259,#0d3b66,#1b1046);background-size:300% 300%;animation:shift 14s ease infinite}
+#sky,#hearts{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;overflow:hidden}
+#hearts i{position:absolute;bottom:-40px;font-style:normal;color:#ff6f91;opacity:.55;animation:rise linear infinite}
+main{position:relative;width:min(100%,560px)}
+.page{display:none;flex-direction:column;gap:16px;padding:clamp(22px,6vw,42px);border-radius:28px;background:rgba(20,10,48,.72);border:2px solid #ffc145;backdrop-filter:blur(8px)}
+.page.active{display:flex;animation:pop .5s ease}
+h1,h2{font-family:'Baloo Thambi 2',sans-serif;line-height:1.25}
+h1{font-size:clamp(2rem,9vw,3.2rem)}
+h1 span{display:block;font-size:2em;color:#ffc145;animation:glow 2s ease-in-out infinite}
+h2{font-size:clamp(1.35rem,5vw,1.8rem);overflow-wrap:anywhere}
+input,textarea{width:100%;padding:14px;border-radius:14px;border:2px solid transparent;font:inherit;font-size:1rem;color:#1b1046;background:#fff6ec}
+textarea{resize:vertical}
+button{flex:1;padding:14px 22px;border:0;border-radius:50px;font:700 1.05rem Nunito,sans-serif;color:#1b1046;background:#ffc145;cursor:pointer}
+button.ghost{background:transparent;color:#fff6ec;border:2px solid #fff6ec}
+:focus-visible{outline:3px solid #ff6f91;outline-offset:2px}
+.row{display:flex;gap:12px}
+progress{width:100%;height:10px;accent-color:#ff6f91}
+.heart{font-size:5rem;color:#ff4f79;animation:beat 1.2s infinite}
+output{font-size:2rem;font-weight:700}
+input[type=range]{padding:0;accent-color:#ff4f79}
+blockquote{font-size:1.2rem;font-style:italic;line-height:1.6;color:#ffe0a3}
+#error{margin-top:12px;font-weight:700;color:#ffd0d9}
+@keyframes shift{50%{background-position:100% 100%}}
+@keyframes rise{to{transform:translateY(-110vh) rotate(40deg)}}
+@keyframes glow{50%{text-shadow:0 0 28px #ffc145}}
+@keyframes beat{15%{transform:scale(1.2)}}
+@keyframes pop{from{opacity:0;transform:scale(.93)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}#sky,#hearts{display:none}}

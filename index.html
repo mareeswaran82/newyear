@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Year 2027 | Namma Bond</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="hearts" aria-hidden="true"></div>
+<main>
+  <section id="start" class="page active">
+    <h1>Happy New Year <span>2027</span></h1>
+    <p>Puthu varusham, pazhaya paasam. Namma bond pathi konjam pesalama?</p>
+    <label for="name">Unga name</label>
+    <input id="name" maxlength="30" autocomplete="name" placeholder="Name type pannunga">
+    <button id="startBtn">Start pannalam</button>
+  </section>
+
+  <section id="rate" class="page">
+    <h2>Namma bond-ku neenga evlo mark kuduppinga?</h2>
+    <div class="heart">❤</div>
+    <output id="rateValue">5 / 10</output>
+    <input type="range" id="rating" min="1" max="10" value="5" aria-label="Bond rating">
+    <button id="rateBtn">Next</button>
+  </section>
+
+  <section id="quiz" class="page">
+    <progress id="bar" max="10"></progress>
+    <small id="count"></small>
+    <h2 id="question"></h2>
+    <textarea id="answer" rows="5" placeholder="Manasula irukarathu ezhuthunga..." aria-labelledby="question"></textarea>
+    <div class="row">
+      <button id="backBtn" class="ghost">Back</button>
+      <button id="nextBtn">Next</button>
+    </div>
+  </section>
+
+  <section id="thanks" class="page">
+    <h2 id="thankName"></h2>
+    <blockquote id="quote"></blockquote>
+    <button id="sendBtn">Submit and complete</button>
+    <p id="status" role="status"></p>
+  </section>
+  <p id="error" role="alert"></p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
